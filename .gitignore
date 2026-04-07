@@ -124,3 +124,12 @@ docs/_build/
 third_party/
 vendor/
 !third_party/.gitkeep
+
+# Claude Code / AI Tools
+.claude/
+.claude.json
+claude.json
+.clauderc
+.aider*
+.cursor/
+.continue/
