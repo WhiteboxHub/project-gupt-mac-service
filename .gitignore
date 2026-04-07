@@ -1,0 +1,126 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/
+bin/
+lib/
+*.app/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+*.cmake
+
+# Compiled Object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.la
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# macOS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.pbxuser
+!default.pbxuser
+!default.mode1v3
+!default.mode2v3
+!default.perspectivev3
+
+# CLion / IntelliJ
+.idea/
+cmake-build-*/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Logs
+*.log
+logs/
+
+# Configuration files with secrets
+gupt.conf
+*.conf
+!gupt.conf.example
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
+*.cert
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Test output
+Testing/
+test_results/
+
+# Code coverage
+*.gcda
+*.gcno
+*.gcov
+coverage/
+
+# Profiling
+*.prof
+*.out
+
+# Documentation build
+docs/build/
+docs/_build/
+
+# Package files
+*.tar.gz
+*.zip
+*.dmg
+
+# Backup files
+*.bak
+*.backup
+
+# Local environment
+.env
+.env.local
+
+# Dependencies
+third_party/
+vendor/
+!third_party/.gitkeep

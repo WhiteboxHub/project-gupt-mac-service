@@ -1,0 +1,26 @@
+# GuPT Configuration File
+# Copy this file to gupt.conf and customize for your setup
+
+# Network Settings
+control_port=5900
+video_port=5901
+use_udp=true
+
+# Video Settings
+width=1920
+height=1080
+fps=30
+bitrate=5000000
+
+# Security Settings
+password=your_secure_password_here
+use_tls=false
+cert_file=
+key_file=
+
+# Advanced Settings (optional)
+# Uncomment to customize
+
+# capture_fps=30
+# hardware_acceleration=true
+# keyframe_interval=60
